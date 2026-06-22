@@ -1,4 +1,55 @@
-/*Coloco . para ser uma classe */
-.fonte-xs {
-  font-size: 4px;
+:root{
+  font-size: 16px;
 }
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: lightcoral;
+}
+
+header > nav{
+  background-color: lightpink;
+}
+
+header nav ul{
+  display: flex;
+  gap: 1rem;
+
+}
+.main-page{
+  display: flex;
+}
+
+header ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+aside{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: lightsalmon;
+  width: 50%;
+}
+
+aside ul{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightpink;
+}
+main > article{
+  background-color: lightcyan;
+  padding: 0.5rem 1rem;
+}
+
+footer{padding: 4rem;
+  display: flex;
+  justify-content: center;
+  background-color: lightgray;
+  height: 5rem;
+}
+
